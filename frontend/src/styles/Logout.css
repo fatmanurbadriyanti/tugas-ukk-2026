@@ -1,0 +1,9 @@
+.logout {
+  color: red;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.logout:hover {
+  text-decoration: underline;
+}

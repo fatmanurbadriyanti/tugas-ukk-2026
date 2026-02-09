@@ -1,0 +1,190 @@
+/* ===============================
+   ADMIN LIGHT PREMIUM THEME
+   =============================== */
+
+.pl-wrap {
+  display: flex;
+  min-height: 100vh;
+  background: #f6f8ff;
+  font-family: "Segoe UI", sans-serif;
+  color: #222;
+}
+
+/* ===============================
+   SIDEBAR
+   =============================== */
+.pl-sidebar {
+  width: 270px;
+  background: white;
+  border-right: 1px solid #e5e7eb;
+  padding: 20px 16px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 4px 0 18px rgba(0, 0, 0, 0.05);
+}
+
+.pl-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.pl-badge {
+  width: 48px;
+  height: 48px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #ff4d6d, #ff758f);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 900;
+  font-size: 20px;
+  color: white;
+  box-shadow: 0 0 12px rgba(255, 77, 109, 0.35);
+}
+
+.pl-brandTitle {
+  font-size: 20px;
+  font-weight: 800;
+  color: #ff4d6d;
+}
+
+.pl-brandSub {
+  font-size: 12px;
+  color: #666;
+}
+
+/* NAV MENU */
+.pl-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.pl-link {
+  text-decoration: none;
+  color: #333;
+  padding: 12px 14px;
+  border-radius: 14px;
+  font-size: 15px;
+  transition: 0.25s;
+}
+
+.pl-link:hover {
+  background: rgba(255, 77, 109, 0.08);
+}
+
+.pl-link.active {
+  background: linear-gradient(135deg, #ff4d6d, #ff758f);
+  color: white;
+  font-weight: 700;
+  box-shadow: 0 0 10px rgba(255, 77, 109, 0.35);
+}
+
+/* LOGOUT */
+.pl-sidebarBottom {
+  margin-top: auto;
+}
+
+.pl-logout {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #ff4d6d, #ff758f);
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+.pl-logout:hover {
+  opacity: 0.9;
+}
+
+/* ===============================
+   MAIN AREA
+   =============================== */
+.pl-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* HEADER */
+.pl-header {
+  height: 70px;
+  background: white;
+  border-bottom: 1px solid #e5e7eb;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 22px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+}
+
+/* SEARCH */
+.pl-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #f1f5ff;
+  padding: 10px 14px;
+  border-radius: 14px;
+  width: 340px;
+  border: 1px solid #e5e7eb;
+}
+
+.pl-searchInput {
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #222;
+  width: 100%;
+  font-size: 14px;
+}
+
+.pl-searchInput::placeholder {
+  color: #888;
+}
+
+/* USER CHIP */
+.pl-userChip {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  border-radius: 14px;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+}
+
+.pl-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 14px;
+  background: rgba(255, 77, 109, 0.15);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #ff4d6d;
+  font-weight: bold;
+}
+
+.pl-userName {
+  font-weight: 700;
+  color: #222;
+}
+
+.pl-userRole {
+  font-size: 12px;
+  color: #666;
+}
+
+/* ===============================
+   CONTENT
+   =============================== */
+.pl-content {
+  padding: 25px;
+}
